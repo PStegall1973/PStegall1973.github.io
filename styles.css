@@ -89,6 +89,8 @@ p { margin: 0 0 16px; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .footer-inner p { margin: 0; }
 .footer-inner a { color: #dce5ef; text-decoration: none; }
+.footer-inner p a {color: #8bbcf0;text-decoration: underline;font-weight: 600;}
+.footer-inner p a:hover {color: #ffffff;}
 
 @media (max-width: 780px) {
   .header-inner { align-items: flex-start; flex-direction: column; padding: 14px 0; gap: 8px; }
